@@ -1,5 +1,5 @@
 Project Part 2 Deliverables
-- [Backlog](https://app.asana.com/0/1143833267686793/board)
+- [Backlog - click each box to expand them](https://app.asana.com/0/1143833267686793/board)
 - [Mockups and Storyboard](https://www.figma.com/file/5NcFNLyibzER4GXZYQAgGs/CMPUT-301?node-id=1%3A44)
 - Object Oriented Analysis
 - [Glossary and Copyright](https://github.com/CMPUT301F19T29/moody-blues/wiki/Glossary-and-Copyright)
