@@ -4,7 +4,16 @@
 A representation of an Emotional State that can be associated with a Mood Event. Each emotion has a set emoji and colour
 
 ### Emotional State
-A word that identifies and describes an emotion. Ex. "Sad"
+A word that identifies and describes an emotion, as well as an associated color. These include:
+* Happy (Green), used when the user is feeling good
+* Upset (Blue), used when the user is feeling down
+* Excited (Yellow), used when the user is looking forward to something
+* Agitated (Red), used when the user is annoyed
+* Bored (Black), used when the user feels without purpose
+* Uncertain (Violet), used when the user does not know what to do
+
+### Follow
+An interaction between two users. A user can request another user for permission to view the latter's most recent mood. The user who requests this interaction is called a follower, and the user who accept or rejects this is called the followee. The 'following' is the list of moods that a user can see.
 
 ### Mood Event 
 A user recorded event that contains information about the emotion the user felt at the time, the date and time of the event, and possibly a social situation, location, image, or comment. 
