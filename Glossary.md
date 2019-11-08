@@ -13,7 +13,7 @@ A word that identifies and describes an emotion, as well as an associated color.
 * Uncertain (Violet), used when the user does not know what to do
 
 ### Follow
-An interaction between two users. A user can request another user for permission to view the latter's most recent mood. The user who requests this interaction is called a follower, and the user who accept or rejects this is called the followee. The 'following' is the list of moods that a user can see.
+An interaction between two users. A user can request another user for permission to view the latter's most recent mood. The user who requests this interaction is called a follower, and the user who accept or rejects this is called the followee. The 'feed' is the list of moods that a user can see.
 
 ### Mood Event 
 A user recorded event that contains information about the emotion the user felt at the time, the date and time of the event, and possibly a social situation, location, image, or comment. 
