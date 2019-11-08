@@ -5,7 +5,7 @@ This first image is the high level overview of the project. Each Package inherit
 [High-Level Image](https://drive.google.com/open?id=1EpvaMmXtCD3jEyKXuajwCKV89DHCbB89)
 
 ### Package Level Analysis
-Each Package contains, at minimum, a `Contract`, `Presenter`, `View`. Each Package represents a scren
+Each Package follows the MVP pattern and contains, at minimum, a `Contract`, `Presenter`, `View`. Each Package represents a screen in the app.
 
 [Package-Level Image](https://drive.google.com/open?id=1K-EEG_XevMpq8DA8OnY0S2AQUZD_BuaU)
 ## Part 2
