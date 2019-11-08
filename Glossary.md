@@ -28,7 +28,12 @@ The ability to view another user's information, such as their most recent mood.
 Someone who has created an account in the Moody Blues app.
 
 ### Social Situation
-A phrase that describes the user's environment at the time of the associated Mood Event
+A phrase that describes the user's environment at the time of the associated Mood. This is one of:
+* Alone
+* With one other person
+* With two to several people
+* With a group
+* None
 
 ### User
 Someone who uses the Moody Blues android app.
