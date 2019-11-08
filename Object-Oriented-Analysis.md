@@ -1,3 +1,14 @@
+## Part 3
+### Application Level Analysis
+This first image is the high level overview of the project. Each Package inheriting from `BasePresenter` and `BaseView` are a screen. For readability, only the package names are listed here. Full package contents are in the Package Level analysis below.
+
+[High-Level Image](https://drive.google.com/open?id=1EpvaMmXtCD3jEyKXuajwCKV89DHCbB89)
+
+### Package Level Analysis
+Each Package contains, at minimum, a `Contract`, `Presenter`, `View`. Each Package represents a scren
+
+[Package-Level Image](https://drive.google.com/open?id=1K-EEG_XevMpq8DA8OnY0S2AQUZD_BuaU)
+## Part 2
 [Diagram Link](https://drive.google.com/open?id=1DpC3iP7_m4CBHKN3uBAzgiWfIuGik46y)
 
 Notes:
