@@ -9,7 +9,7 @@ A word that identifies and describes an emotion, as well as an associated color.
 * Upset (Blue), used when the user is feeling down
 * Excited (Yellow), used when the user is looking forward to something
 * Agitated (Pink), used when the user is annoyed
-* Bored (Orange), used when the user feels without purpose
+* Bored (Brown), used when the user feels without purpose
 * Uncertain (Violet), used when the user does not know what to do
 
 ### Follow
