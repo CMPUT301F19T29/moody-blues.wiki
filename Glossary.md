@@ -8,8 +8,8 @@ A word that identifies and describes an emotion, as well as an associated color.
 * Happy (Green), used when the user is feeling good
 * Upset (Blue), used when the user is feeling down
 * Excited (Yellow), used when the user is looking forward to something
-* Agitated (Red), used when the user is annoyed
-* Bored (Black), used when the user feels without purpose
+* Agitated (Pink), used when the user is annoyed
+* Bored (Orange), used when the user feels without purpose
 * Uncertain (Violet), used when the user does not know what to do
 
 ### Follow
@@ -24,7 +24,7 @@ The list of mood events created by a user
 ### Permission 
 The ability to view another user's information, such as their most recent mood.
 
-###Reason
+### Reason
 A user can enter a short message of up to 20 characters or 3 words, whichever is shorter, that describe their reason for adding the mood.
 
 ### Registered User
