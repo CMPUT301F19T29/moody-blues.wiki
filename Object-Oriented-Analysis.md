@@ -13,3 +13,10 @@ Each Package follows the MVP pattern and contains, at minimum, a `Contract`, `Pr
 
 Notes:
 - Due to limitations on the UML software, it wasn't indicating composition. However, the User and Mood models are included in a number of presenters and can be seen in the diagram as members of that class. 
+
+## Part 4
+To make the diagrams easier to read, they are split into two parts as they were in part 3. The first is a high level overview of the application, where each package represents a screen, and each screen contains a `Contract`, `Presenter`, and `View`. The second diagram contains the details of those packages.
+
+[High Level](https://drive.google.com/file/d/1ZAT7YtCw4qPheTH0rU-F8T2fhBvFblcU/view?usp=sharing)
+
+[Package Level](https://drive.google.com/file/d/1yZKTXRskwJn2GoUHgZShr0Xr2oobE1Fj/view?usp=sharing)
